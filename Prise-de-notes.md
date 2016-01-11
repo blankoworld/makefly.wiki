@@ -1,5 +1,17 @@
 # Prochaine version : 0.5
 
+L'axe principal de cete nouvelle version devrait être : KISS. Ce qui en fait une tâche difficile.
+
+Il faut que l'utilisateur puisse se sentir à l'aise dans l'installation, la configuration et l'utilisation de Makefly : 
+
+  * utiliser des commandes simples pour l'installer
+  * avoir une configuration intuitive (JSON ou YAML ?)
+  * avoir un exécutable Makefly (ou autre nomination ?) pour gérer les billets, compiler le blog et publier le contenu
+
+## Installation
+
+Écrire un script permettant de générer un exécutable de Makefly afin de l'exporter en paquet Debian (ou autres paquets).
+
 ## Architecture
 
 Revoir la manière dont est conçu le moteur de blog pour permettre de générer : 
@@ -30,12 +42,21 @@ Quel format choisir pour la documentation ?
 
 ## Les dépôts
 
+Idée : utiliser plusieurs dépôts git dans le même dépôt ? Comme ça les tests et la documentation sont ailleurs mais peuvent être générés si on a bien configuré le fichier pour git-repo (ou similaire).
+
 Il faudrait pouvoir choisir soit d'avoir UN dépôt qui contient tout, soit un dépôt par axe principal : 
 
   * tests
   * documentation
   * principal (code de base)
   * scripts de génération de la documentation, de génération des archives compressées du projet pour une version donnée, etc.
+
+Il serait intéressant d'avoir les branches suivantes sur le dépôt principal : 
+
+  * master (seulement les versions stables et les tags de version)
+  * dev (la branche en développement constant)
+  * weblog (le blog du projet)
+  * perso (ma branche)
 
 ## Bibliothèques
 
@@ -48,3 +69,23 @@ Il serait intéressant d'utiliser :
 ## Parallélisation
 
 Il faudrait pouvoir paralléliser les tâches dans Makefly afin d'améliorer le temps d'exécution.
+
+## Publication d'une nouvelle version de Makefly
+
+Lister les points à suivre pour publier Makefly : 
+
+  * Adapter le Changelog pour mettre la date du jour
+  * Ajouter un nouveau tag sur le dépôt
+  * Générer la documentation
+  * Publier la documentation
+  * Générer les archives compressées de la nouvelle version
+  * Tester les archives
+  * Publier les archives
+  * Mettre à jour le site web
+  * Ajouter une news sur le blog
+  * Ajouter une news sur LinuxFr
+  * Éditer le Changelog sur la branche DEV pour se mettre en mode "trunk"
+
+## Docker
+
+Générer un fichier Docker qui permette d'utiliser ledit Docker comme commande "makefly" sur l'hôte local (avec une option --volume par exemple).
