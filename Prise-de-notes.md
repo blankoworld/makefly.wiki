@@ -12,6 +12,19 @@ Il faut que l'utilisateur puisse se sentir à l'aise dans l'installation, la con
 
 Écrire un script permettant de générer un exécutable de Makefly afin de l'exporter en paquet Debian (ou autres paquets).
 
+Un Makefile est d'usage pour : 
+
+  * définir les répertoires par défaut de l'installation finale (genre de PREFIX)
+  * générer les liens entre les différents fichiers en fonction des répertoires de l'installation finale
+  * poser une copie des éléments nécessaires dans un dossier "2beinstalled" (par exemple)
+  * installer les fichiers résultants à l'aide de la commande ```make install```
+  * prévoir aussi la désinstallation des fichiers
+
+Nous pourrions par exemple générer : 
+
+  * un dossier /lib qui contient les bibliothèques Lua
+  * un exécutable /usr/bin/makefly qui appelle les bons fichiers de /lib et puisse être utilisé **depuis n'importe quel dossier du système**
+
 ## Architecture
 
 Revoir la manière dont est conçu le moteur de blog pour permettre de générer : 
@@ -117,3 +130,7 @@ Permettre la traduction en plusieurs langues du produit :
   * Permettre l'utilisation/génération/maintenance de plusieurs blogs
   * Générer le blog en plusieurs langues (probablement utiliser la fonctionnalité de génération de plusieurs blogs)
   * Permettre la personnalisation de l'URL
+
+## Divers
+
+Écrire Makefly en **Moonscript** pour simplifier la génération du code, la lecture, la maintenance, etc. ? Cela fait partie du KISS.
