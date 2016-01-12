@@ -26,6 +26,10 @@ Peut-être voir pour faire plusieurs templates à cette fin ? Mais si on veut un
 
 Serait-il possible d'utiliser le pattern "Factory" afin de générer ce qu'il faut ?
 
+**Autre idées** : 
+
+  * Trier les billets par année, mois, puis date afin d'obtenir une URL plus sympa pour le référencement
+
 ## Documentation
 
 Le wiki de Github n'est pas bon pour cela car on ne garde pas d'historique.
