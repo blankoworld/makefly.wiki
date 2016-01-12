@@ -89,3 +89,15 @@ Lister les points à suivre pour publier Makefly :
 ## Docker
 
 Générer un fichier Docker qui permette d'utiliser ledit Docker comme commande "makefly" sur l'hôte local (avec une option --volume par exemple).
+
+## Test
+
+Trouver un outil de test afin de pouvoir générer plusieurs blogs.
+
+Liens : 
+
+  * http://olivinelabs.com/busted/
+
+## Fonctionnalités
+
+  * Permettre l'utilisation/génération/maintenance de plusieurs blogs
