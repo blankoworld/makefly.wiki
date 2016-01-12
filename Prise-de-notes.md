@@ -98,6 +98,18 @@ Liens :
 
   * http://olivinelabs.com/busted/
 
+## I18N
+
+Permettre la traduction en plusieurs langues du produit :
+
+  * documentation
+  * sortie console de la commande makefly
+  * contenu du blog (résultat public)
+  * site web
+  * blog (en plusieurs langues)
+
 ## Fonctionnalités
 
   * Permettre l'utilisation/génération/maintenance de plusieurs blogs
+  * Générer le blog en plusieurs langues (probablement utiliser la fonctionnalité de génération de plusieurs blogs)
+  * Permettre la personnalisation de l'URL
