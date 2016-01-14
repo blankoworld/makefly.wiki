@@ -25,6 +25,14 @@ Nous pourrions par exemple générer :
   * un dossier /lib qui contient les bibliothèques Lua
   * un exécutable /usr/bin/makefly qui appelle les bons fichiers de /lib et puisse être utilisé **depuis n'importe quel dossier du système**
 
+### Packaging
+
+Si Makefly est utilisable depuis n'importe où et installable sur un système, il devient intéresser de :
+
+  * faire un .rockspec (pour être installable depuis luarocks) Cf. https://github.com/keplerproject/luarocks/wiki/Rockspec-format
+  * faire un fichier Makefile d'installation
+  * packager Makefly en .deb, .rpm, etc. pour différentes distributions
+
 ## Architecture
 
 Revoir la manière dont est conçu le moteur de blog pour permettre de générer : 
