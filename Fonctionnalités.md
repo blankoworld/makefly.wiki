@@ -39,28 +39,7 @@ Liste des fonctionnalités courantes ou souhaitées
   * [x] Badge StatusNet (Cf. [Badge ELI](http://eli.depotoi.re/)
   * [x] Sauvegarde de son blog : sauve l'ensemble des dossiers et fichiers nécessaires pour refaire fonctionner son blog avec une autre version de Makefly
   * [ ] Sauvegarde contenant des informations sur la version du Makefly que nous avons => permettrait de pouvoir faire des migrations entre plusieurs versions de Makefly !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-----
-
-
-backup command
-publish command
-theme creation command
-You can so:
-
-create posts
-add tags to them
-add specific keywords to them
-add image
-generate an RSS feed
-give some static files (for an example to share PDF)
-have your own template
-create some static pages
-translate Makefly in your language
-prepare some post and publish them in the future
-add comments on each post
-add an about page, an introduction on main page and/or a specific footer content
-display your identica statuses in sidebar
-backup your configuration file, theme, static files and some important files for your Makefile blog
-publish your blog on the web
-create your own theme
+  * [ ] Système de migration entre les versions
+  * [x] Outil de publication basique. **À développer plus encore ?**
+  * [x] Outil de création de thème. Reste simple pour le moment (car copie le dossier thème de base). Une bonne documentation et un système de template plus intuitif devrait améliorer les choses.
+  * [x] Système d'inclusion d'une entête et/ou d'une enqueue personnalisable sur chaque page. Par exemple pour l'utilisation de l'affichage d'un bandeau publicitaire ou d'un texte de remerciement en fin de chaque page du blog.
