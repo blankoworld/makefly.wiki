@@ -35,6 +35,8 @@ Si Makefly est utilisable depuis n'importe où et installable sur un système, i
 
 ## Architecture
 
+### Code
+
 Revoir la manière dont est conçu le moteur de blog pour permettre de générer : 
 
   * de la documentation
@@ -47,9 +49,23 @@ Peut-être voir pour faire plusieurs templates à cette fin ? Mais si on veut un
 
 Serait-il possible d'utiliser le pattern "Factory" afin de générer ce qu'il faut ?
 
+### Base de données
+
 **Autre idées** : 
 
   * Trier les billets par année, mois, puis date afin d'obtenir une URL plus sympa pour le référencement
+  * Nommer les fichier SRC de la même manière que les fichiers DB. Ceci afin de faciliter le travail de l'utilisateur quand il veut supprimer un fichier, lister les billets, etc.
+
+### Répertoires
+
+  * src comme source principale:
+    * qui contient une arborescence de tous les fichiers. Si c'est de la doc ou un wiki, ça passe. En fichier .md
+    * si on veut un blog, on remplit un dossier autre nommé "blog" qui contient des fichiers .md (placer le dossier DANS src ou bien à côté de SRC ?)
+    * si on a un blog, il faut pouvoir remplir les méta-données : donc un autre répertoire avec les méta-données ? => assez embêtant à gérer
+  * result = dossier résultant (qui sera publié sur le web). On supprime "pub".
+  * abandonner le dossier DB si on peut inclure des tags particulier dans le code Markdown ? L'avantage du fichier DB, c'est qu'il permet d'ajouter des méta-données par l'utilisateur. Sans casser Makefly ni adapter le code.
+  * dossier test pour les tests
+  * dossier doc pour la doc
 
 ## Documentation
 
@@ -133,11 +149,28 @@ Permettre la traduction en plusieurs langues du produit :
   * site web
   * blog (en plusieurs langues)
 
+## Format des billets : Markdown
+
+  * utiliser Markdown (quelle bibliothèque ?)
+  * trouver comment ajouter des **smileys**
+  * trouver comment ajouter des métas données dans les billets, ce qui éviterait d'avoir 2 fichiers pour chaque billet
+
+## Plugins
+
+  * ajouter un dossier plugins
+  * dans lequel un dossier EST un plugin
+  * trouver une méthode pour activer/désactiver un plugin (faire une liste dans le fichier de configuration ?)
+  * trouver ce que le plugin peut faire pour modifier le fonctionnement de makefly :
+    * des hooks à surcharger pour Makefly ?
+    * ou bien pouvoir tout surcharger ?
+
 ## Fonctionnalités
 
-  * Permettre l'utilisation/génération/maintenance de plusieurs blogs
+  * Permettre l'utilisation/génération/maintenance de **plusieurs blogs** (en même temps ?)
   * Générer le blog en plusieurs langues (probablement utiliser la fonctionnalité de génération de plusieurs blogs)
+  * Générer **soit blog, documentation ou site vitrine** (triple mode)
   * Permettre la personnalisation de l'URL
+  * **Plugins** possible !
 
 ## Divers
 
