@@ -12,8 +12,8 @@ Je ne suis cependant pas responsable du manque de données ou des imprécisions 
 
 Parce qu'on sait tous que lorsque nous serons grands, c'est dans le Pays Théorie que nous voudrons vivre, car en Théorie tout va bien.
 
-  * Notes pour les prochaines version
-  * Fonctionnalités
+  * [Notes pour la prochaine version](./Prise-de-notes)
+  * [Fonctionnalités](./Fonctionnalités)
 
 # Makefly, comment ça marche
 
