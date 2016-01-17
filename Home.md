@@ -17,4 +17,4 @@ Parce qu'on sait tous que lorsque nous serons grands, c'est dans le Pays Théori
 
 # Makefly, comment ça marche
 
-  * Notes de DEV (dans makefly-devtools)
+  * [Notes de DEV](https://github.com/blankoworld/makefly-devtools/blob/master/doc/DEV.README.fr.md) (dans makefly-devtools)
