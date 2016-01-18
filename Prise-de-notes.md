@@ -42,6 +42,7 @@ Revoir la manière dont est conçu le moteur de blog pour permettre de générer
   * de la documentation
   * un site vitrine (site statique avec quelques pages)
   * un blog
+  * un microblog (façon https://olivier.dossmann.net/pensees/ ou encore Shaarli)
 
 Peut-être voir pour faire plusieurs templates à cette fin ? Mais si on veut un blog avec des pages statiques, comment procéder ? Ou bien les 3 à la fois ?
 
