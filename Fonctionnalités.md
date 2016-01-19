@@ -75,3 +75,22 @@
   * Permalink est présent dans les deux. C'est donc une **ÉQUIVALENCE**
   * Hugo peut générer un sitemap, contrairement à Makefly. C'est un **PLUS** par rapport à Makefly
   * Page 404 personnalisable, comme Makefly. C'est une **ÉQUIVALENCE**.
+  * Choix de la date pour un billet donné, comme Makefly, c'est une **ÉQUIVALENCE**
+  * Contenu multilangue est possible sous Hugo, d'une manière plus poussée que Makefly. C'est un **PLUS** par rapport à Makefly
+  * Hugo ne permet pas d'avoir son aide en ligne de commande en autre chose qu'en anglais. C'est un **MOINS** par rapport à Makefly. Mais ce n'est pas si important
+  * Comme [ELI](http://eli.depotoi.re/) est en Javascript, il s'installe autant sous Hugo que sous Makefly. C'est une **ÉQUIVALENCE**
+  * Hugo, comme Makefly, permettent de générer un template. C'est une **ÉQUIVALENCE**
+  * Avec le système de templates partiels d'Hugo, la fonctionnalité d'introduction et de conclusion incluts dans Makefly est induite. C'est une **ÉQUIVALENCE**
+  * Du fait d'une large communauté, les [systèmes d'imports depuis Hugo](https://gohugo.io/tools/) se multiplient. Il ne reste plus qu'à en faire un pour migrer depuis Makefly. C'est un **PLUS** par rapport à Makefly
+
+# Conclusion
+
+La comparaison avec Hugo des fonctionnalités présentes et envisagées sous Makefly ne laisse aucune erreur : il serait plus intelligent de passer à Hugo comme gestionnaire de site statique.
+
+Cependant cela me demande : 
+
+  * la création d'un script d'import : makefly2hugo
+  * le passage de mon site principal en Hugo
+  * le test d'Hugo avec un template spécifique pour voir si on peut générer "PorteAil" avec
+  * migrer mon blog vers mon site principal (lui-même migré en Hugo)
+  * fusionner mon microblog (Tergiversions) en Hugo
