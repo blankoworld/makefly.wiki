@@ -59,4 +59,19 @@
   * rapide, bien plus que Makefly du fait que ce soit écrit en Go, donc peut lancer plusieurs processus pour achever son travail. C'est un **PLUS** par rapport à Makefly
   * propose des meta-tags personnalisables. C'était une fonctionnalitée souhaitée sous Makefly. C'est un **PLUS** par rapport à Makefly
   * propose comme meta-tags *categories* et *tags*, tout comme Makefly. C'est une **ÉQUIVALENCE**.
-  * propose un système permettant de générer à la fois un site façon documentation, blog ou encore site vitrine ; des fonctionnalités fortement souhaitées dans Makefly. C'est un **PLUS** par rapport à Makefly
+  * propose un système permettant de générer à la fois un site façon documentation, blog ou encore site vitrine ; des fonctionnalités fortement souhaitées dans Makefly. Il utilise ce qu'il appelle la taxonomie (catégories et sous-catégories d'éléments). C'est un **PLUS** par rapport à Makefly.
+  * un dossier static existe pour délivrer du contenu statique, comme Makefly. C'est une **ÉQUIVALENCE**.
+  * plusieurs systèmes de templates sont disponibles, rendant facile la création de ces derniers avec des conditions et des boucles. C'est un **PLUS** par rapport à Makefly
+  * la pagination est possible sous Hugo, comme Makefly, mais avec possibilité de le paramétrer et de l'ajouter pour les sections et taxonomies. C'est un **PLUS** indéniable à Makefly
+  * plusieurs systèmes de commentaires utilisant Javascript sont possible, tout comme Makefly finalement. C'est une **ÉQUIVALENCE**
+  * la fonctionnalité de *Sommaire* sur une page donnée est possible. Une fonctionnalité souhaité sous Makefly, notamment en ajoutant des ancres HTML aux titres contenus dans l'article. C'est un **PLUS** par rapport à Makefly
+  * un menu peut-être généré, contrairement à Makefly. C'est un **PLUS** par rapport à Makefly
+  * Hugo ne gère pas spécialement plus les billets que Makefly. C'est une **ÉQUIVALENCE**
+  * En revanche, Hugo ajoute une notion de **brouillon** afin de publier ou non des articles. C'est une fonctionnalité souhaitée de Makefly. C'est donc un **PLUS** par rapport à Makefly
+  * Hugo et Makefly proposent une page d'à propos. C'est une **ÉQUIVALENCE**
+  * Avec l'ajout des *shortcodes* sous Hugo, on a la possibilité d'étendre les fonctionnalités Markdown en générant du HTML spécifique suivant le shortcode et ses arguments. Utile pour inclure des vidéos, des présentations ou tout simplement un lien vers une page de son propre site. Sous Makefly la seule chose qui existe est l'utilisation de variables pour faire des liens vers des pages du site. C'est donc un **PLUS** par rapport à Makefly
+  * Hugo propose un flux RSS, comme Makefly. Mais propose aussi un flux suivant la taxonomie. Il est donc possible d'avoir un flux RSS par section. Comme sous Nanoblogger à l'époque. C'est donc un **PLUS** par rapport à Makefly
+  * On peut personnaliser l'URL de son billet, etc. en utilisant les sections, la taxonomie ou encore un paramètre (metadata) du billet. C'est donc un **PLUS** par rapport à Makefly
+  * Permalink est présent dans les deux. C'est donc une **ÉQUIVALENCE**
+  * Hugo peut générer un sitemap, contrairement à Makefly. C'est un **PLUS** par rapport à Makefly
+  * Page 404 personnalisable, comme Makefly. C'est une **ÉQUIVALENCE**.
