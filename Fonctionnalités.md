@@ -1,6 +1,6 @@
-# Fonctionnalités
+# Expression des besoins suite à l'utilisation de Makefly
 
-Liste des fonctionnalités courantes ou souhaitées
+## Liste des fonctionnalités courantes ou souhaitées
 
   * [x] page d'accueil (avec derniers billets) => **on devrait pouvoir choisir QUOI afficher sur la page d'accueil** parmi la liste des billets du blog, un fichier statique défini ou encore le début de la documentation/wiki
   * [x] Tri ascendant/descendant des billets de la page d'accueil avec une limite personnalisable. On peut ainsi afficher : 
@@ -43,3 +43,20 @@ Liste des fonctionnalités courantes ou souhaitées
   * [x] Outil de publication basique. **À développer plus encore ?**
   * [x] Outil de création de thème. Reste simple pour le moment (car copie le dossier thème de base). Une bonne documentation et un système de template plus intuitif devrait améliorer les choses.
   * [x] Système d'inclusion d'une entête et/ou d'une enqueue personnalisable sur chaque page. Par exemple pour l'utilisation de l'affichage d'un bandeau publicitaire ou d'un texte de remerciement en fin de chaque page du blog.
+
+## Comparaison avec Hugo
+
+[Hugo](http://gohugo.io) est un générateur de site statique écrit en Go. En lisant la documentation et en testant l'outil, je crois avoir trouvé une solution aux besoins exprimés ci-avant.
+
+Élements qui répondent au besoin : 
+
+  * Hugo est un binaire installable par simple copier/coller. Ce qui facilite son intégration dans les distributions, son lancement, son utilisation, etc. C'était souhaité par Makefly pour une version future. C'est donc un **PLUS** par rapport à Makefly
+  * L'avantage du binaire fait que le dossier complet de notre site Hugo peut-être mis sous Git. On a ainsi une sauvegarde et un historique de notre site. Ce qui rend la fonctionnalité/commande *backup* de Makefly inutile. C'est un **PLUS** par rapport à Makefly
+  * Les statistiques Github de [la version 0.15 d'Hugo](https://github.com/spf13/hugo/releases/tag/v0.15) montrent que le nombre de contributeurs est à 87 avec 377 contributions. Ce qui dépasse largement le nombre vu sous Makefly. On peut estimer que c'est un gage de pérénité. C'est un **PLUS** par rapport à Makefly.
+  * Utilise le format Markdown, comme Makefly. C'est une **ÉQUIVALENCE**.
+  * Le langage Markdown n'est pas le seul. D'autres sont possibles. C'est un **PLUS** par rapport à Markdown.
+  * le serveur embarqué permet de visualiser le résultat avant de l'envoyer sur un serveur. Cela évite des problèmes entre adresses relatives/absolues avant envoi. C'est un **PLUS** par rapport à Makefly
+  * rapide, bien plus que Makefly du fait que ce soit écrit en Go, donc peut lancer plusieurs processus pour achever son travail. C'est un **PLUS** par rapport à Makefly
+  * propose des meta-tags personnalisables. C'était une fonctionnalitée souhaitée sous Makefly. C'est un **PLUS** par rapport à Makefly
+  * propose comme meta-tags *categories* et *tags*, tout comme Makefly. C'est une **ÉQUIVALENCE**.
+  * propose un système permettant de générer à la fois un site façon documentation, blog ou encore site vitrine ; des fonctionnalités fortement souhaitées dans Makefly. C'est un **PLUS** par rapport à Makefly
